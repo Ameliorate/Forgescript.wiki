@@ -12,4 +12,4 @@ Example:
 
 Other Fields:
 
-Array Depends -- See [Depends.] (https://github.com/Ameliorate/Forgescript/wiki/Declaring-dependencies)
+Array "Depends" -- See [Depends.] (https://github.com/Ameliorate/Forgescript/wiki/Declaring-dependencies)
